@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Han | Personal Portfolio</title>
+    <meta
+      name="description"
+      content="A personal portfolio showcasing selected projects, experiments, and product work by Han."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Han home">
+        <span class="brand-mark">H</span>
+        <span>Han</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero-workspace.png"
+          alt="A bright workspace with a laptop, sketches, and project materials."
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Designer, builder, and curious technologist</p>
+          <h1 id="hero-title">I make useful digital things with a careful eye for the experience around them.</h1>
+          <p class="hero-copy">
+            A small collection of web apps, interactive prototypes, product experiments, and systems I have shaped from
+            loose ideas into working artifacts.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#work">View selected work</a>
+            <a class="button secondary" href="mailto:hello@example.com">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Portfolio highlights">
+        <div>
+          <strong>12+</strong>
+          <span>Projects shipped</span>
+        </div>
+        <div>
+          <strong>4</strong>
+          <span>Domains explored</span>
+        </div>
+        <div>
+          <strong>End to end</strong>
+          <span>From concept to launch</span>
+        </div>
+      </section>
+
+      <section class="section intro" aria-labelledby="intro-title">
+        <div class="section-kicker">Overview</div>
+        <div class="intro-grid">
+          <h2 id="intro-title">Selected work across apps, prototypes, and tools.</h2>
+          <p>
+            My favorite projects sit at the intersection of craft and clarity: interfaces that remove friction,
+            prototypes that make an idea easier to judge, and systems that stay understandable as they grow.
+          </p>
+        </div>
+      </section>
+
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Work</div>
+            <h2 id="work-title">Things I have made</h2>
+          </div>
+          <p>Representative examples you can tailor with your real titles, links, and outcomes.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-meta">
+              <span>Web app</span>
+              <span>Product design</span>
+            </div>
+            <h3>Decision Workspace</h3>
+            <p>
+              A focused workspace for comparing options, saving evidence, and turning messy research into clear next
+              steps.
+            </p>
+            <ul class="project-points">
+              <li>Built reusable comparison views and note capture flows.</li>
+              <li>Designed a calmer information layout for repeated use.</li>
+              <li>Reduced decision review time by making context scannable.</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Prototype</span>
+              <span>Interactive</span>
+            </div>
+            <h3>Spatial Experiment Lab</h3>
+            <p>
+              A browser-based prototype exploring how 3D scenes, controls, and feedback can make abstract data feel more
+              tangible.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Tooling</span>
+              <span>Automation</span>
+            </div>
+            <h3>Workflow Helper</h3>
+            <p>
+              A lightweight internal tool for turning repetitive project setup and status gathering into predictable
+              one-click actions.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Research</span>
+              <span>UX systems</span>
+            </div>
+            <h3>Knowledge Map</h3>
+            <p>
+              A structured archive for connecting notes, references, and decisions so that past thinking stays useful
+              after the meeting ends.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Process</div>
+            <h2 id="process-title">How I tend to work</h2>
+          </div>
+        </div>
+        <div class="process-list">
+          <div>
+            <span>01</span>
+            <h3>Frame the problem</h3>
+            <p>Clarify the audience, constraints, and outcome before committing to a solution shape.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Make it testable</h3>
+            <p>Build the smallest useful version that can reveal whether the idea actually helps.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Polish the edges</h3>
+            <p>Tune layout, language, states, and performance until the experience feels intentional.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div>
+          <div class="section-kicker">About</div>
+          <h2 id="about-title">I like projects where thinking and making happen close together.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I enjoy moving between strategy and implementation: sketching a direction, building the real thing, then
+            tightening it until the result feels obvious in the best way.
+          </p>
+          <p>
+            Recently I have been especially interested in web interfaces, AI-assisted workflows, spatial computing, and
+            the small product details that make people trust a tool.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2 id="contact-title">Have a project, role, or idea worth shaping?</h2>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built by Han</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
